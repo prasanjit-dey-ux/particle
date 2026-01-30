@@ -1,0 +1,21 @@
+body {
+  margin: 0;
+  background: #0b0b0b;
+  overflow: hidden;
+}
+
+canvas {
+  display: block;
+}
+
+.hint {
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  color: white;
+  font-family: system-ui, sans-serif;
+  font-size: 14px;
+  opacity: 0.8;
+  pointer-events: none;
+}
